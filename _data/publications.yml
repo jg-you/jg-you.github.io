@@ -6,6 +6,14 @@
 # name/url pairs; add `open_access: true` to show the open-access mark.
 
 preprints:
+  - title: "How many dimensions do networks need? A minimum description length approach"
+    authors: "A. Lizotte, J.-G. Young, and A. Allard"
+    links:
+      - name: "arXiv.org"
+        url: "https://doi.org/10.48550/arXiv.2611.36674"
+      - name: "Software"
+        url: "https://github.com/dynamicalab/tharp"
+
   - title: "Exact Bayesian layers via characteristic functions"
     authors: "W. H. W. Thompson, G. St-Onge, L. Hébert-Dufresne, and J.-G. Young"
     links:
