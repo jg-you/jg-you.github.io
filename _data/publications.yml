@@ -6,6 +6,13 @@
 # name/url pairs; add `open_access: true` to show the open-access mark.
 
 preprints:
+  - title: "Network epidemiology of Ebola epidemics"
+    authors: "L. Hébert-Dufresne, J.-G. Young, A. Allard, J. Bedson, L. Skrip, D. Pedi, M. F. Jalloh, B. Raulier, O. Lapointe-Gagné, A. Jambai, and B. M. Althouse"
+    note: "Revised December 10, 2026"
+    links:
+      - name: "arXiv.org"
+        url: "https://doi.org/10.48550/arXiv.2111.08686"
+
   - title: "How many dimensions do networks need? A minimum description length approach"
     authors: "A. Lizotte, J.-G. Young, and A. Allard"
     links:
@@ -67,12 +74,6 @@ preprints:
     links:
       - name: "arXiv.org"
         url: "https://dx.doi.org/10.48550/arXiv.2206.12711"
-
-  - title: "The network epidemiology of an Ebola epidemic"
-    authors: "L. Hébert-Dufresne, J.-G. Young, J. Bedson, L. Skrip, D. Pedi, M. F. Jalloh, B. Raulier, O. Lapointe-Gagné, A. Jambai, A. Allard and B. Althouse"
-    links:
-      - name: "arXiv.org"
-        url: "https://dx.doi.org/10.48550/arXiv.2111.08686"
 
 journals:
   - title: "Inferring signed social networks from contact patterns"
